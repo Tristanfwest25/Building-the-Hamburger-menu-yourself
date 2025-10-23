@@ -1,0 +1,41 @@
+body{
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.container::after {
+    content: "Default View";
+    display: block;
+    font-size: 2em;
+    text-align: center;
+    padding: 50px 0;
+    color: black;
+}
+
+/*Mobile View*/
+@media only screen and (max-width: 599px) {
+    body {
+        background-color: lightblue;
+    }
+    .container::after {
+        content: "Mobile View";
+        color: white;
+    }
+
+}
+
+/*Tablet View*/
+@media only screen and (min-width: 600px) and (max-width: 899px) {
+    body {
+        background-color: lightgreen;
+    }
+    .container::after {
+        content: "Tablet View";
+        color: white;
+    }
+}
+
+
+/*Desktop View*/
